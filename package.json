@@ -1,0 +1,20 @@
+{
+  "name": "cjsmodule6pruebas",
+  "version": "1.0.0",
+  "description": "Probando node.js ",
+  "keywords": [
+    "js",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "ElsaMalle",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node ./scr/main.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
